@@ -1,5 +1,5 @@
 <script>
-  import { todos } from '../stores/todoStore.js';
+  import { todos } from '../stores/todoStore.svelte.js';
 
   let { todo } = $props();
   let editing = $state(false);

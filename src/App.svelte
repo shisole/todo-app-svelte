@@ -2,7 +2,7 @@
   import TodoForm from './components/TodoForm.svelte';
   import TodoList from './components/TodoList.svelte';
   import TodoFilters from './components/TodoFilters.svelte';
-  import { stats } from './stores/todoStore.js';
+  import { getStats } from './stores/todoStore.svelte.js';
 </script>
 
 <div class="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-purple-50">
@@ -20,7 +20,7 @@
       <div class="rounded-xl border border-gray-200 bg-white/80 p-4 shadow-sm backdrop-blur-sm">
         <TodoList />
 
-        {#if $stats.total > 0}
+        {#if getStats().total > 0}
           <div class="mt-4 border-t border-gray-100 pt-4">
             <TodoFilters />
           </div>
